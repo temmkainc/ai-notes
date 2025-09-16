@@ -1,16 +1,25 @@
-# ai_notes
+# AI Notes
 
-A new Flutter project.
+**AI Notes** is a Flutter application for creating and managing text notes. It has optional AI-powered summarization to help organize and condense unstructured or lengthy notes.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **Create, Edit, Delete Notes** – Manage notes easily with a simple interface.  
+- **AI Summarization (Optional)** – Automatically structure notes using AI.  
+- **Local Storage** – Notes are stored locally using Hive for fast and persistent access.  
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## AI Integration
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Summarizes note content via **OpenRouter API**.  
+
+## Technologies
+- Flutter & Dart  
+- Hive for local storage  
+- OpenRouter API for AI summarization  
+
+## Notes
+- API keys and sensitive data are loaded from environment variables.  
+- AI summarization is optional — notes can be created and edited without using AI.
